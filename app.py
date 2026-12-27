@@ -30,12 +30,12 @@ st.markdown(
     """
     <style>
       .block-container {padding-top: 3rem; max-width: 1100px;}
-      .verdict {border-radius: 10px; padding: 1.1rem 1.3rem; color: #222;}
+      .verdict {border-radius: 10px; padding: 1.1rem 1.3rem; color: light-dark(#222, #f2f2f2);}
       .verdict .big {font-size: 1.6rem; font-weight: 700; line-height: 1.3;}
-      .verdict .sub {font-size: 1rem; color: #444;}
-      .High   {background: #fdecea; border-left: 6px solid #c0392b;}
-      .Medium {background: #fef6e6; border-left: 6px solid #d98324;}
-      .None   {background: #eaf5ef; border-left: 6px solid #2e7d4f;}
+      .verdict .sub {font-size: 1rem; color: light-dark(#444, #cfcfcf);}
+      .High   {background: light-dark(#fdecea, #3d1f1c); border-left: 6px solid #c0392b;}
+      .Medium {background: light-dark(#fef6e6, #3a2c14); border-left: 6px solid #d98324;}
+      .None   {background: light-dark(#eaf5ef, #17321f); border-left: 6px solid #2e7d4f;}
     </style>
     """,
     unsafe_allow_html=True,

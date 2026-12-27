@@ -1,2 +1,5 @@
 [theme]
 primaryColor = "#2d6a9f"
+
+[theme.dark]
+primaryColor = "#4a8fc7"
