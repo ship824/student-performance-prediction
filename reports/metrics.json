@@ -1,0 +1,192 @@
+{
+  "math": {
+    "period1": {
+      "model_name": "Gradient boosting",
+      "leaderboard": [
+        {
+          "model": "Baseline (same chance for everyone)",
+          "log_loss": 0.6335,
+          "roc_auc": 0.5,
+          "accuracy": 0.6709
+        },
+        {
+          "model": "Logistic regression",
+          "log_loss": 0.3326,
+          "roc_auc": 0.9205,
+          "accuracy": 0.843
+        },
+        {
+          "model": "Gradient boosting",
+          "log_loss": 0.3273,
+          "roc_auc": 0.9196,
+          "accuracy": 0.838
+        }
+      ],
+      "evaluation": {
+        "accuracy": 0.843,
+        "baseline_accuracy": 0.6709,
+        "roc_auc": 0.922,
+        "confusion_matrix": [
+          [
+            93,
+            37
+          ],
+          [
+            25,
+            240
+          ]
+        ],
+        "failed": 130,
+        "failed_on_support_list": 118,
+        "support_list": 183
+      },
+      "importance": {
+        "G1": 0.3806,
+        "absences": 0.0043,
+        "failures": 0.0032
+      }
+    },
+    "period2": {
+      "model_name": "Gradient boosting",
+      "leaderboard": [
+        {
+          "model": "Baseline (same chance for everyone)",
+          "log_loss": 0.6335,
+          "roc_auc": 0.5,
+          "accuracy": 0.6709
+        },
+        {
+          "model": "Logistic regression",
+          "log_loss": 0.2151,
+          "roc_auc": 0.9699,
+          "accuracy": 0.9013
+        },
+        {
+          "model": "Gradient boosting",
+          "log_loss": 0.1934,
+          "roc_auc": 0.9723,
+          "accuracy": 0.9013
+        }
+      ],
+      "evaluation": {
+        "accuracy": 0.8937,
+        "baseline_accuracy": 0.6709,
+        "roc_auc": 0.9702,
+        "confusion_matrix": [
+          [
+            112,
+            18
+          ],
+          [
+            24,
+            241
+          ]
+        ],
+        "failed": 130,
+        "failed_on_support_list": 123,
+        "support_list": 152
+      },
+      "importance": {
+        "G2": 0.3206,
+        "G1": 0.0106,
+        "absences": 0.0015,
+        "failures": 0.0009
+      }
+    }
+  },
+  "portuguese": {
+    "period1": {
+      "model_name": "Gradient boosting",
+      "leaderboard": [
+        {
+          "model": "Baseline (same chance for everyone)",
+          "log_loss": 0.4297,
+          "roc_auc": 0.4993,
+          "accuracy": 0.8459
+        },
+        {
+          "model": "Logistic regression",
+          "log_loss": 0.2178,
+          "roc_auc": 0.9461,
+          "accuracy": 0.906
+        },
+        {
+          "model": "Gradient boosting",
+          "log_loss": 0.2167,
+          "roc_auc": 0.9316,
+          "accuracy": 0.9183
+        }
+      ],
+      "evaluation": {
+        "accuracy": 0.9153,
+        "baseline_accuracy": 0.8459,
+        "roc_auc": 0.945,
+        "confusion_matrix": [
+          [
+            65,
+            35
+          ],
+          [
+            20,
+            529
+          ]
+        ],
+        "failed": 100,
+        "failed_on_support_list": 84,
+        "support_list": 143
+      },
+      "importance": {
+        "G1": 0.3884,
+        "failures": 0.0054,
+        "absences": -0.0021
+      }
+    },
+    "period2": {
+      "model_name": "Logistic regression",
+      "leaderboard": [
+        {
+          "model": "Baseline (same chance for everyone)",
+          "log_loss": 0.4297,
+          "roc_auc": 0.4993,
+          "accuracy": 0.8459
+        },
+        {
+          "model": "Logistic regression",
+          "log_loss": 0.1594,
+          "roc_auc": 0.9699,
+          "accuracy": 0.9322
+        },
+        {
+          "model": "Gradient boosting",
+          "log_loss": 0.1696,
+          "roc_auc": 0.9595,
+          "accuracy": 0.9276
+        }
+      ],
+      "evaluation": {
+        "accuracy": 0.9291,
+        "baseline_accuracy": 0.8459,
+        "roc_auc": 0.9623,
+        "confusion_matrix": [
+          [
+            69,
+            31
+          ],
+          [
+            15,
+            534
+          ]
+        ],
+        "failed": 100,
+        "failed_on_support_list": 86,
+        "support_list": 122
+      },
+      "importance": {
+        "G2": 0.1903,
+        "G1": 0.0769,
+        "absences": -0.0004,
+        "failures": -0.0014
+      }
+    }
+  }
+}
